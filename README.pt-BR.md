@@ -28,6 +28,13 @@
   <img src="assets/mre-ai-demo.gif" alt="MRE·AI em 30 segundos: critérios, ranking com evidências, privacidade" width="800">
 </p>
 
+## Assista à visão geral
+
+<p align="center">
+  <a href="https://youtu.be/qvaR6Y36c1g"><img src="assets/video-overview-pt-br.png" alt="Vídeo de visão geral do MRE·AI no YouTube" width="640"></a><br>
+  <sub>▶️ <a href="https://youtu.be/qvaR6Y36c1g">MRE·AI: recrutamento completo com IA | Visão geral</a> (2:41)</sub>
+</p>
+
 ## Por que o MRE·AI
 
 A triagem é onde o recrutador perde a maior parte da semana. O MRE·AI lê cada currículo pelos **seus** critérios, sempre do mesmo jeito, e mostra **por que** cada candidato recebeu a nota — com trechos do próprio currículo como evidência. A decisão continua sendo das pessoas.

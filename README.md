@@ -28,6 +28,13 @@
   <img src="assets/mre-ai-demo.gif" alt="MRE·AI in 30 seconds: criteria, ranking with evidence, privacy" width="800">
 </p>
 
+## Watch the overview
+
+<p align="center">
+  <a href="https://youtu.be/qvaR6Y36c1g"><img src="assets/video-overview-pt-br.png" alt="MRE·AI overview video on YouTube" width="640"></a><br>
+  <sub>▶️ <a href="https://youtu.be/qvaR6Y36c1g">MRE·AI: complete recruiting with AI — overview</a> (2:41, in Portuguese)</sub>
+</p>
+
 ## Why MRE·AI
 
 Screening is where recruiters lose most of their week. MRE·AI reads every CV against **your** criteria, the same way every time, and shows **why** each candidate got their score — with quotes from the CV as evidence. People stay in charge of every decision.

@@ -7,6 +7,7 @@ O que mudou no MRE·AI, do mais novo para o mais antigo. Recursos marcados como 
 **Security and explainability · Segurança e explicabilidade**
 - 🛡️ **Extra security layer against manipulated CVs**: hidden text, invisible characters, look-alike letters and instructions for the AI are detected and neutralized; every result shows the check, with a printable security report. · **Camada extra de segurança** contra currículos manipulados, com relatório de segurança para imprimir.
 - 🔎 **Evidence per criterion**: each rating shows the CV words behind it, also in the CSV and the hiring manager's link. · **Evidência por critério** em cada nota.
+- 🎬 **Overview video** on YouTube (Portuguese): [youtu.be/qvaR6Y36c1g](https://youtu.be/qvaR6Y36c1g). · **Vídeo de visão geral** no YouTube.
 - 📡 **Recruiter's Radar** (demo): the 8 a.m. e-mail with what is late, what is due today and what just arrived. · **Radar do Recrutador** (demonstração): o e-mail das 8h.
 
 ## v1.3 — early December 2026 · início de dezembro de 2026
