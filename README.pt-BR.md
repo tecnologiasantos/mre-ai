@@ -19,7 +19,8 @@
   <a href="https://tecnologiasantos.com/mre-ai/">Teste grátis</a> ·
   <a href="docs/architecture.md">Arquitetura</a> ·
   <a href="docs/security-privacy.md">Segurança e privacidade</a> ·
-  <a href="CHANGELOG.md">Novidades</a>
+  <a href="CHANGELOG.md">Novidades</a> ·
+  <a href="https://www.youtube.com/channel/UCcWshNepHTIfWxXY-3ZU8Eg">YouTube</a>
 </p>
 
 ---
@@ -32,7 +33,7 @@
 
 <p align="center">
   <a href="https://youtu.be/qvaR6Y36c1g"><img src="assets/video-overview-pt-br.png" alt="Vídeo de visão geral do MRE·AI no YouTube" width="640"></a><br>
-  <sub>▶️ <a href="https://youtu.be/qvaR6Y36c1g">MRE·AI: recrutamento completo com IA | Visão geral</a> (2:41)</sub>
+  <sub>▶️ <a href="https://youtu.be/qvaR6Y36c1g">MRE·AI: recrutamento completo com IA | Visão geral</a> (2:41) · <a href="https://www.youtube.com/channel/UCcWshNepHTIfWxXY-3ZU8Eg?sub_confirmation=1">Inscreva-se no canal</a></sub>
 </p>
 
 ## Por que o MRE·AI
@@ -92,6 +93,6 @@ Preços atualizados: **[tecnologiasantos.com/mre-ai](https://tecnologiasantos.co
 Esta é a **vitrine pública** do MRE·AI: documentação, telas, arquitetura e novidades. O código-fonte do produto é privado.
 
 - 🐞 Encontrou uma falha de segurança? Veja [SECURITY.md](SECURITY.md).
-- 💬 Dúvidas, demonstrações ou parcerias: **support@tecnologiasantos.com** · [LinkedIn](https://www.linkedin.com/in/tecnologiasantos)
+- 💬 Dúvidas, demonstrações ou parcerias: **support@tecnologiasantos.com** · [LinkedIn](https://www.linkedin.com/in/tecnologiasantos) · [YouTube](https://www.youtube.com/channel/UCcWshNepHTIfWxXY-3ZU8Eg)
 
 <sub>© 2026 Tecnologia Santos. Todos os direitos reservados. MRE·AI é um produto da Tecnologia Santos.</sub>
